@@ -242,5 +242,36 @@
     "link": "https://form.jotform.com/260846555614059",
     "published": true,
     "weight": "Approximately 20 lbs"
+  },
+  {
+    "name": "Figgy",
+    "age": "3 months",
+    "breed": "Terrier mix",
+    "sex": "Female",
+    "image": "content/Figgy.png",
+    "description": "Figgy is a shy young terrier puppy who is learning that people aren't scary. She is receiving lots of socialization and will benefit from a patient family committed to building her confidence.",
+    "link": "https://form.jotform.com/260846555614059",
+    "published": true
+  },
+  {
+    "name": "Pudding",
+    "age": "3 months",
+    "breed": "Terrier mix",
+    "sex": "Male",
+    "weight": "Approximately 10 lbs",
+    "image": "content/Pudding.png",
+    "description": "Pudding is a shy little terrier puppy who is learning to trust people. He is receiving lots of socialization and is looking for a patient family who will help him build confidence as he grows.",
+    "link": "https://form.jotform.com/260846555614059",
+    "published": true
+  },
+  {
+    "name": "Sammy",
+    "age": "1 year",
+    "breed": "Mini Australian Shepherd",
+    "sex": "Male",
+    "image": "content/Sammy.jpg",
+    "description": "Sammy is a purebred Mini Aussie and registered American Stock Dog looking for an Aussie-savvy home. He is crate trained and housebroken. He is wary of new people, especially men, but becomes a cuddle bug once comfortable. Consistency and positive associations will help him build trust. He was surrendered for herding and heeling children, so he needs a home without young children. No cats or apartments, please.",
+    "link": "https://form.jotform.com/260846555614059",
+    "published": true
   }
 ]
